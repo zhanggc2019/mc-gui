@@ -1,0 +1,7 @@
+{
+  "name": "MC GUI",
+  "slug": "mc-gui",
+  "identifier": "local.mc-gui.desktop",
+  "version": "1.0.0",
+  "icon": "resources/icon.png"
+}
